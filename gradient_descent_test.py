@@ -1,6 +1,6 @@
 import pytest
 
-from gradient.gradient_descent import f, gradient, gradient_descent, gss, steepest_descent
+from gradient_descent import f, gradient, gradient_descent, gss, steepest_descent
 
 
 def test_f():

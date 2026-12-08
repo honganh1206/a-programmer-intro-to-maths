@@ -1,6 +1,6 @@
 from assertpy import assert_that
-from interpolate.interpolate import interpolate
-from interpolate.polynomial import Polynomial, ZERO
+from interpolate import interpolate
+from polynomial import Polynomial, ZERO
 import pytest
 
 EPSILON = 1e-9

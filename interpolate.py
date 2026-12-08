@@ -6,7 +6,7 @@
 # f + g == Polynomial([-7, 19, 3, 5])
 # f(1) == 6
 
-from interpolate.polynomial import ZERO, Polynomial
+from polynomial import ZERO, Polynomial
 
 
 def interpolate(points):

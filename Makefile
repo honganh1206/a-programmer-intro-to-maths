@@ -1,5 +1,5 @@
 PYTHON ?= .venv/bin/python
-MODULE ?= interpolate.secret_sharing
+MODULE ?= secret_sharing
 
 .PHONY: run interactive
 

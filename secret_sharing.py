@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 
-from interpolate.interpolate import interpolate
-from interpolate.polynomial import Polynomial
+from interpolate import interpolate
+from polynomial import Polynomial
 
 secret = 1234
 original = Polynomial([secret, 17, 9])

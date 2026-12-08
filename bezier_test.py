@@ -1,5 +1,5 @@
 from assertpy import assert_that
-from interpolate.bezier import bezier, bezier_derivative
+from bezier import bezier, bezier_derivative
 import pytest
 
 EPSILON = 1e-9

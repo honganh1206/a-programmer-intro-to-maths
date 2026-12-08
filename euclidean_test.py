@@ -1,6 +1,6 @@
 import pytest
 
-from interpolate.euclidean import extended_gcd
+from euclidean import extended_gcd
 
 
 @pytest.mark.parametrize('a, b, expected_gcd', [
